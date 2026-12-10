@@ -35,6 +35,7 @@
 | [2213-longest-substring-of-one-repeating-character](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2256-minimum-average-difference](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2295-replace-elements-in-an-array](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/2295-replace-elements-in-an-array) |
 | [2574-left-and-right-sum-differences](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/2574-left-and-right-sum-differences) |
 | [2747-count-zero-request-servers](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -88,6 +89,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/2196-create-binary-tree-from-descriptions) |
+| [2295-replace-elements-in-an-array](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/2295-replace-elements-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -284,6 +286,7 @@
 | [1260-shift-2d-grid](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1260-shift-2d-grid) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2295-replace-elements-in-an-array](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3561-resulting-string-after-adjacent-removals) |
