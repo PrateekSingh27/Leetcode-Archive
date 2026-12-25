@@ -163,6 +163,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/0486-predict-the-winner) |
+| [0672-bulb-switcher-ii](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1201-ugly-number-iii) |
 | [1406-stone-game-iii](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1406-stone-game-iii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -384,6 +385,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1267-count-servers-that-communicate) |
@@ -476,6 +478,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3514-number-of-unique-xor-triplets-ii) |
@@ -499,6 +502,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1267-count-servers-that-communicate) |
