@@ -21,6 +21,7 @@
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1536-minimum-swaps-to-arrange-a-binary-grid](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1536-minimum-swaps-to-arrange-a-binary-grid) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -239,6 +240,7 @@
 | [0678-valid-parenthesis-string](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/0678-valid-parenthesis-string) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1386-cinema-seat-allocation](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1386-cinema-seat-allocation) |
+| [1536-minimum-swaps-to-arrange-a-binary-grid](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1536-minimum-swaps-to-arrange-a-binary-grid) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -424,6 +426,7 @@
 | [1260-shift-2d-grid](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1267-count-servers-that-communicate) |
 | [1301-number-of-paths-with-max-score](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1301-number-of-paths-with-max-score) |
+| [1536-minimum-swaps-to-arrange-a-binary-grid](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1536-minimum-swaps-to-arrange-a-binary-grid) |
 | [1992-find-all-groups-of-farmland](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1992-find-all-groups-of-farmland) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/2812-find-the-safest-path-in-a-grid) |
