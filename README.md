@@ -57,6 +57,7 @@
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3525-find-x-value-of-array-ii](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3525-find-x-value-of-array-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -214,6 +215,7 @@
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3620-network-recovery-pathways](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3620-network-recovery-pathways) |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3700-number-of-zigzag-arrays-ii) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3751-total-waviness-of-numbers-in-range-i) |
@@ -444,6 +446,7 @@
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3310-remove-methods-from-project](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3310-remove-methods-from-project) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3620-network-recovery-pathways](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3620-network-recovery-pathways) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -456,6 +459,7 @@
 ## Topological Sort
 |  |
 | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3620-network-recovery-pathways](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3620-network-recovery-pathways) |
 ## Combinatorics
 |  |
@@ -491,6 +495,7 @@
 | [1386-cinema-seat-allocation](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3514-number-of-unique-xor-triplets-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -574,4 +579,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/0319-bulb-switcher) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/PrateekSingh27/Leetcode-Archive/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
